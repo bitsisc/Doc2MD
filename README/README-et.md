@@ -1,34 +1,23 @@
-### Kasutusjuhend — Doc2MD
+# Doc2MD: Kasutusjuhend
 
-**Doc2MD** konverteerib teie dokumendid (PDF, DOCX, DOC, ODT) puhtasse **Markdown (.md)** vormingusse.
+**Doc2MD** on Windowsi programm, mis teisendab dokumendid **Markdowni tekstiks (.md)**, mis sobib tehisintellekti rakendustele.
 
-#### **Miks konverteerida failid Markdown-vormingusse (.md)?**
+- Failid: PDF, skannitud PDF, DOCX, ODT, JPG, PNG. Töötab ilma internetita.
+- Skannitud PDF-e ja pilte loetakse tekstituvastusega (OCR) kreeka ja inglise keeles.
+- Teie faili ei laadita kuhugi üles.
 
-PDF- ja DOCX-failid sisaldavad keerukat vormingut, mis raskendab Tehisintellekti mudelite (ChatGPT, Claude, Gemini jne) tekstitöötlust.
+## Sammud
 
-* **Optimaalne TI arusaamine:** Markdown säilitab tekstistruktuuri (pealkirjad, loendid, tabelid) lihttekstina, võimaldades tehisintellektil dokumente täpselt analüüsida.
-* **Tokenite kokkuhoid:** Kasutab märgatavalt vähem kontekstimälu, võimaldades lisada sisendisse mahukamaid dokumente.
-* **Vigadeta:** Kõrvaldab vigased märgid ja vormindusvead, mis tekivad otse PDF-ist kopeerimisel.
+1. Lohistage fail aknasse või klõpsake **„Vali fail“**.
+2. Kontrollige teksti ja parandage vajalik.
+3. Klõpsake **„Kopeeri“** või **„Salvesta nimega...“**.
 
-#### **Kasutussammud:**
+## Piirangud
 
-1. **Keele valik (Valikuline):** Klõpsake paremal üleval asuval ikoonil eelistatud keele valimiseks.
-2. **Faili importimine:**
-   * Lohistage fail alasse **"Lohistage fail siia"** (Drag & Drop), **või**
-   * Klõpsake nupul **"Vali fail (pdf-docx-odt)"** selle leidmiseks arvutist.
-3. **Automaatne konverteerimine:** Protsess algab koheselt.
-4. **Eeelvaade:** Kontrollige tulemust aknas **"Markdowni eelvaade"**.
-5. **Salvestamine:** Klõpsake **"Salvesta nimega..."** `.md`-faili allalaadimiseks (või "Sulge").
+Dokumendi pilte üle ei kanta. Joonteta PDF-tabelid, matemaatilised valemid ja OCR-tekst vajavad kontrollimist.
+
+Vajab Windows 10 või 11 (64-bitine) koos Microsoft Edge WebView2-ga.
 
 ---
 
-**Autoriõigused:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Litsents (MIT Litsents)**
-
-Käesolevaga antakse tasuta luba igale isikule selle tarkvara kasutamiseks, kopeerimiseks ja levitamiseks ilma piiranguteta.
-
-#### **Vastutuse loobumine**
-
-TARKVARA PAKUTAKSE "NAGU ON", ILMA IGASUGUSE GARANTIITA. AUTORID EI VASTUTA ÜHEGI NÕUDE EGA KAHJU EEST.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT-litsents. Kolmandate osapoolte teekidel on oma litsentsid. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

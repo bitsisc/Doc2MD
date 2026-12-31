@@ -1,34 +1,23 @@
-### Ghid de utilizare — Doc2MD
+# Doc2MD: Ghid de utilizare
 
-**Doc2MD** convertește documentele dumneavoastră (PDF, DOCX, DOC, ODT) într-un format **Markdown (.md)** curat și structurat.
+**Doc2MD** este un program pentru Windows care convertește documente în text **Markdown (.md)**, potrivit pentru aplicații de IA.
 
-#### **De ce să convertiți fișierele în Markdown (.md)?**
+- Fișiere: PDF, PDF scanate, DOCX, ODT, JPG, PNG. Funcționează fără internet.
+- Fișierele PDF scanate și imaginile sunt citite prin recunoașterea textului (OCR), în greacă și engleză.
+- Fișierul dvs. nu este încărcat nicăieri.
 
-Fișierele PDF și DOCX conțin coduri complexe de formatare care îngreunează procesarea de către modelele de Inteligență Artificială (ChatGPT, Claude, Gemini etc.).
+## Pași
 
-* **Înțelegere optimă pentru AI:** Markdown păstrează doar structura esențială a textului (titluri, liste, tabele) în text simplu, permițând AI-ului să analizeze documentele cu o precizie maximă.
-* **Economie de Tokenuri:** Ocupă mai puțină memorie de context, permițându-vă să introduceți documente mai mari în conversații.
-* **Fără erori:** Elimină caracterele corupte și erorile de formatare cauzate de simpla copiere din PDF-uri.
+1. Trageți fișierul în fereastră sau apăsați **„Alege fișierul”**.
+2. Verificați textul și corectați ce este necesar.
+3. Apăsați **„Copiere”** sau **„Salvează ca...”**.
 
-#### **Pași de utilizare:**
+## Limite
 
-1. **Selectare limbă (Opțional):** Faceți clic pe pictograma din dreapta sus pentru a alege limba dorită.
-2. **Import fișier:**
-   * Trageți fișierul în zona **„Trageți fișierul aici”** (Drag & Drop), **sau**
-   * Apăsați butonul **„Alegeți fișierul (pdf-docx-odt)”** pentru a-l căuta în computer.
-3. **Conversie automată:** Procesul începe imediat.
-4. **Previzualizare:** Verificați textul în fereastra **„Previzualizare Markdown”**.
-5. **Salvare:** Apăsați **„Salvare ca...”** pentru a descărca fișierul `.md` (sau „Închidere” pentru a reveni).
+Imaginile din document nu sunt preluate. Tabelele PDF fără linii, formulele matematice și textul obținut prin OCR trebuie verificate.
+
+Necesită Windows 10 sau 11 (64 de biți) cu Microsoft Edge WebView2.
 
 ---
 
-**Drepturi de autor:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licență (MIT License)**
-
-Se acordă gratuit permisiunea oricărei persoane care obține o copie a acestui software de a-l utiliza fără restricții, cu condiția includerii notei de drepturi de autor de mai sus.
-
-#### **Declinarea responsabilității**
-
-SOFTWARE-UL ESTE FURNIZAT „CA ATARE”, FĂRĂ NICIUN FEL DE GARANȚIE. AUTORII NU SUNT RĂSPUNZĂTORI PENTRU NICIUN FEL DE DAUNE SAU RECLAMAȚII REZULTATE DIN UTILIZAREA SOFTWARE-ULUI.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). Licență MIT. Bibliotecile terților au propriile licențe. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

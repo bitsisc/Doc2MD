@@ -1,34 +1,23 @@
-### Användarhandbok — Doc2MD
+# Doc2MD: Bruksanvisning
 
-**Doc2MD** konverterar dina dokument (PDF, DOCX, DOC, ODT) till ett rent **Markdown-format (.md)**.
+**Doc2MD** är ett Windows-program som omvandlar dokument till **Markdown-text (.md)**, lämplig för AI-program.
 
-#### **Varför konvertera dina filer till Markdown (.md)?**
+- Filer: PDF, skannad PDF, DOCX, ODT, JPG, PNG. Det fungerar utan internet.
+- Skannade PDF-filer och bilder läses med textigenkänning (OCR), på grekiska och engelska.
+- Din fil laddas inte upp någonstans.
 
-PDF- och DOCX-filer innehåller komplex formatering som försvårar bearbetning för AI-modeller (ChatGPT, Claude, Gemini etc.).
+## Steg
 
-* **Optimal AI-förståelse:** Markdown bevarar endast textstrukturen (rubriker, listor, tabeller) i klartext, vilket gör att AI kan analysera dina dokument med högsta precision.
-* **Token-besparing:** Det tar upp betydligt mindre kontextminne, vilket gör att du kan skicka in större dokument i dina AI-chattar.
-* **Felfritt:** Eliminerar felaktiga tecken och formateringsfel som uppstår när man kopierar direkt från PDF-filer.
+1. Dra filen till fönstret eller klicka på **”Välj fil”**.
+2. Kontrollera texten och rätta det som behövs.
+3. Klicka på **”Kopiera”** eller **”Spara som...”**.
 
-#### **Steg för användning:**
+## Begränsningar
 
-1. **Välj språk (Valfritt):** Klicka på ikonen i övre högra hörnet för att välja önskat gränssnittsspråk.
-2. **Importera fil:**
-   * Dra och släpp din fil i området **"Dra filen hit"** (Drag & Drop), **eller**
-   * Klicka på knappen **"Välj fil (pdf-docx-odt)"** för att bläddra på din dator.
-3. **Automatisk konvertering:** Konverteringen startar direkt.
-4. **Förhandsgranskning:** Granska resultatet i fönstret **"Markdown-förhandsgranskning"**.
-5. **Spara:** Klicka på **"Spara som..."** för att ladda ner `.md`-filen (eller "Stäng" för att återgå).
+Bilder i dokumentet följer inte med. PDF-tabeller utan linjer, matematiska formler och OCR-text behöver kontrolleras.
+
+Kräver Windows 10 eller 11 (64-bitars) med Microsoft Edge WebView2.
 
 ---
 
-**Upphovsrätt:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licens (MIT License)**
-
-Härmed beviljas gratis tillstånd till alla som erhåller en kopia av denna programvara att använda, kopiera, ändra och distribuera den, förutsatt att ovanstående upphovsrättsmeddelande ingår.
-
-#### **Ansvarsfriskrivning**
-
-PROGRAMVARAN LEVERERAS "I BEFINTLIGT SKICK", UTAN NÅGRA GARANTIER. FÖRFATTAREN ANSVARAR INTE FÖR NÅGRA ANSPRÅK ELLER SKADOR SOM UPPSTÅR FRÅN ANVÄNDNINGEN AV PROGRAMVARAN.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT-licens. Tredjepartsbibliotek har egna licenser. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

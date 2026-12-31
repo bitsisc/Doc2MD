@@ -1,34 +1,23 @@
-### Guida Utente — Doc2MD
+# Doc2MD: Guida all’uso
 
-**Doc2MD** converte i tuoi documenti (PDF, DOCX, DOC, ODT) in un formato **Markdown (.md)** pulito e strutturato.
+**Doc2MD** è un programma per Windows che converte i documenti in testo **Markdown (.md)**, adatto alle applicazioni di IA.
 
-#### **Perché convertire i file in Markdown (.md)?**
+- File: PDF, PDF scansionati, DOCX, ODT, JPG, PNG. Funziona senza internet.
+- I PDF scansionati e le immagini vengono letti con il riconoscimento del testo (OCR), in greco e in inglese.
+- Il file non viene caricato da nessuna parte.
 
-I file PDF e DOCX contengono formattazioni complesse ed elementi superflui che ostacolano l'analisi da parte dei modelli di Intelligenza Artificiale (ChatGPT, Claude, Gemini, ecc.).
+## Passaggi
 
-* **Comprensione IA Ottimale:** Il formato Markdown mantiene solo la struttura essenziale del testo (intestazioni, elenchi, tabelle) in testo semplice, consentendo all'IA di analizzare i documenti con la massima precisione.
-* **Risparmio di Token:** Occupa meno spazio nella memoria di contesto, permettendo di inserire documenti più lunghi nei prompt.
-* **Senza Errori:** Elimina i problemi di caratteri danneggiati e formattazione errata derivanti dal semplice copia-incolla da PDF.
+1. Trascinare il file nella finestra o fare clic su **«Scegli file»**.
+2. Controllare il testo e correggere dove necessario.
+3. Fare clic su **«Copia»** o **«Salva con nome...»**.
 
-#### **Istruzioni per l'uso:**
+## Limiti
 
-1. **Selezione Lingua (Opzionale):** Clicca sull'icona in alto a destra per selezionare la lingua dell'interfaccia.
-2. **Importazione File:**
-   * Trascina il file nell'area **"Trascina il file qui"** (Drag & Drop), **oppure**
-   * Clicca sul pulsante **"Scegli file (pdf-docx-odt)"** per cercarlo sul tuo computer.
-3. **Conversione Automatica:** Il processo di conversione si avvia immediatamente.
-4. **Anteprima:** Controlla il testo generato nella finestra **"Anteprima Markdown"**.
-5. **Salvataggio:** Clicca su **"Salva con nome..."** per scaricare il file `.md` finale (o "Chiudi" per tornare alla schermata principale).
+Le immagini del documento non vengono riportate. Le tabelle PDF senza linee, le formule matematiche e il testo da OCR vanno controllati.
+
+Richiede Windows 10 o 11 (64 bit) con Microsoft Edge WebView2.
 
 ---
 
-**Copyright:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licenza (Licenza MIT)**
-
-Con la presente si concede a chiunque ottenga una copia di questo software la licenza gratuita di utilizzarlo, copiarlo, modificarlo, distribuirlo e venderne copie, a condizione che l'avviso di copyright e questa autorizzazione siano inclusi in tutte le copie.
-
-#### **Esclusione di Responsabilità**
-
-IL SOFTWARE È FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO. IN NESSUN CASO GLI AUTORI SARANNO RESPONSABILI PER EVENTUALI DANNI O PRETESA DERIVANTI DALL'USO DEL SOFTWARE. L'USO È A PROPRIO RISCHIO.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). Licenza MIT. Le librerie di terzi hanno licenze proprie. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

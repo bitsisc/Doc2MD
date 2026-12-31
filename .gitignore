@@ -1,9 +1,11 @@
-# PyInstaller & Build outputs
-build/
-dist/
+# Build
+/build/
+/dist/
+/node_modules/
+/package-lock.json
 *.spec
 
-# Python
+# Python (παλιά έκδοση)
 __pycache__/
 *.pyc
 
@@ -18,4 +20,6 @@ Screenshot*.png
 This-must-be-turned-to-icon.png
 icon_variant_*.png
 
-
+# Claude (εσωτερικές σημειώσεις, όχι στο GitHub)
+HANDOFF.md
+Claude outputs/

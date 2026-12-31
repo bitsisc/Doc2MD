@@ -1,34 +1,23 @@
-### Používateľská príručka — Doc2MD
+# Doc2MD: Návod na použitie
 
-**Doc2MD** konvertuje vaše dokumenty (PDF, DOCX, DOC, ODT) do čistého formátu **Markdown (.md)**.
+**Doc2MD** je program pre Windows, ktorý prevádza dokumenty na text **Markdown (.md)**, vhodný pre aplikácie umelej inteligencie.
 
-#### **Prečo konvertovať súbory do Markdown (.md)?**
+- Súbory: PDF, naskenované PDF, DOCX, ODT, JPG, PNG. Funguje bez internetu.
+- Naskenované súbory PDF a obrázky sa čítajú pomocou rozpoznávania textu (OCR), v gréčtine a angličtine.
+- Váš súbor sa nikam nenahráva.
 
-Súbory PDF a DOCX obsahujú zložité formátovanie, ktoré komplikuje spracovanie modelmi Umeloj Inteligencie (ChatGPT, Claude, Gemini atď.).
+## Postup
 
-* **Optimálne porozumenie AI:** Markdown zachováva iba štruktúru textu (nadpisy, zoznamy, tabuľky) ako čistý text, čo umožňuje AI presne analyzovať vaše dokumenty.
-* **Úspora tokenov:** Spotrebúva výrazne menej kontextovej pamäte, takže môžete do správ vkladať väčšie dokumenty.
-* **Bez chýb:** Eliminuje poškodené znaky a chyby formátovania vznikajúce pri kopírovaní z PDF.
+1. Presuňte súbor do okna alebo kliknite na **„Vybrať súbor“**.
+2. Skontrolujte text a opravte, čo treba.
+3. Kliknite na **„Kopírovať“** alebo **„Uložiť ako...“**.
 
-#### **Návod na použitie:**
+## Obmedzenia
 
-1. **Výber jazyka (Voliteľné):** Kliknutím na ikonu vpravo hore vyberte požadovaný jazyk rozhrania.
-2. **Import súboru:**
-   * Presuňte súbor do oblasti **„Presuňte súbor sem“** (Drag & Drop), **alebo**
-   * Kliknite na tlačidlo **„Vybrať súbor (pdf-docx-odt)“** a vyhľadajte ho v počítači.
-3. **Automatická konverzia:** Konverzia sa spustí okamžite.
-4. **Náhľad:** Skontrolujte výsledok v okne **„Náhľad Markdown“**.
-5. **Uloženie:** Kliknutím na **„Uložiť ako...“** stiahnite `.md` súbor (alebo kliknite na „Zatvoriť“ pre návrat).
+Obrázky z dokumentu sa neprenášajú. Tabuľky PDF bez čiar, matematické vzorce a text z OCR treba skontrolovať.
+
+Vyžaduje Windows 10 alebo 11 (64-bitový) s Microsoft Edge WebView2.
 
 ---
 
-**Autorské práva:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licencia (MIT Licencia)**
-
-Týmto sa bezplatne udeľuje povolenie každej osobe, ktorá získa kópiu tohto softvéru, používateľské práva bez obmedzenia, vrátane kopírovania, úprav a distribúcie.
-
-#### **Vylúčenie zodpovednosti**
-
-SOFTVÉR SA POSKYTUJE „TAK, AKO JE“, BEZ ZÁRUKY AKÉHOKOĽVEK DRUHU. AUTORI NENESÚ ZODPOVEDNOSŤ ZA ŽIADNE NÁROKY ANI ŠKODY VZNIKNUTÉ Z POUŽÍVANIA SOFTVÉRU.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). Licencia MIT. Knižnice tretích strán majú vlastné licencie. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

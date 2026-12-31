@@ -1,34 +1,23 @@
-### Käyttöopas — Doc2MD
+# Doc2MD: Käyttöohje
 
-**Doc2MD** muuntaa asiakirjasi (PDF, DOCX, DOC, ODT) puhtaaseen **Markdown-muotoon (.md)**.
+**Doc2MD** on Windows-ohjelma, joka muuntaa asiakirjat **Markdown-tekstiksi (.md)**, joka sopii tekoälysovelluksille.
 
-#### **Miksi muuntaa tiedostot Markdown-muotoon (.md)?**
+- Tiedostot: PDF, skannattu PDF, DOCX, ODT, JPG, PNG. Se toimii ilman internetiä.
+- Skannatut PDF-tiedostot ja kuvat luetaan tekstintunnistuksella (OCR) kreikaksi ja englanniksi.
+- Tiedostoasi ei lähetetä minnekään.
 
-PDF- ja DOCX-tiedostot sisältävät monimutkaisia muotoiluja, jotka vaikeuttavat tekoälymallien (ChatGPT, Claude, Gemini jne.) tekstinkäsittelyä.
+## Vaiheet
 
-* **Optimaalinen tekoälyn ymmärrys:** Markdown säilyttää vain olennaisen tekstirrakenteen (otsikot, luettelot, taulukot) pelkkänä tekstinä, mikä mahdollistaa tarkat tekoälyanalyysit.
-* **Token-säästö:** Se kuluttaa huomattavasti vähemmän kontekstimuistia, jolloin voit sisällyttää laajempia asiakirjoja kehotteisiisi.
-* **Virheetön teksti:** Poistaa merkki- ja muotoiluvirheet, joita syntyy kopioitaessa tekstiä suoraan PDF-tiedostoista.
+1. Vedä tiedosto ikkunaan tai napsauta **”Valitse tiedosto”**.
+2. Tarkista teksti ja korjaa tarvittaessa.
+3. Napsauta **”Kopioi”** tai **”Tallenna nimellä...”**.
 
-#### **Käyttöohjeet:**
+## Rajoitukset
 
-1. **Kielen valinta (Valinnainen):** Valitse haluamasi kieli oikean yläkulman kuvakkeesta.
-2. **Tiedoston tuonti:**
-   * Vedä ja pudota tiedosto **"Vedä tiedosto tähän"** -alueelle (Drag & Drop), **tai**
-   * Napsauta **"Valitse tiedosto (pdf-docx-odt)"** -painiketta selaaksesi tietokonettasi.
-3. **Automaattinen muunnos:** Muunnos prosessi alkaa välittömästi.
-4. **Esikatselu:** Tarkastele luotua tekstiä **"Markdown-esikatselu"** -ikkunassa.
-5. **Tallennus:** Napsauta **"Tallenna nimellä..."** ladataksesi `.md`-tiedoston (tai "Sulje" palataksesi).
+Asiakirjan kuvat eivät siirry. Viivattomat PDF-taulukot, matemaattiset kaavat ja OCR-teksti on tarkistettava.
+
+Vaatii Windows 10:n tai 11:n (64-bittinen) ja Microsoft Edge WebView2:n.
 
 ---
 
-**Tekijänoikeus:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Lisenssi (MIT-lisenssi)**
-
-Täten myönnetään maksuton lupa jokaiselle, joka saa kopion tästä ohjelmistosta, käyttää, kopioida, muokata ja jakamaan sitä ilman rajoituksia.
-
-#### **Vastuuvapauslauseke**
-
-OHJELMISTO TARJOTAAN "SELLAISENA KUIN SE ON", ILMAN MINKÄÄNLAISTA TAKUUTA. TEKIJÄT EIVÄT OLE VASTUUSSA MISTÄÄN VAATIMUKSISTA TAI VAHINGOISTA.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT-lisenssi. Kolmansien osapuolten kirjastoilla on omat lisenssinsä. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

@@ -1,34 +1,23 @@
-### Instrukcja obsługi — Doc2MD
+# Doc2MD: Instrukcja obsługi
 
-**Doc2MD** konwertuje Twoje dokumenty (PDF, DOCX, DOC, ODT) na przejrzysty format **Markdown (.md)**.
+**Doc2MD** to program dla systemu Windows, który zamienia dokumenty na tekst **Markdown (.md)**, odpowiedni dla aplikacji AI.
 
-#### **Dlaczego warto konwertować pliki na Markdown (.md)?**
+- Pliki: PDF, zeskanowane PDF, DOCX, ODT, JPG, PNG. Działa bez internetu.
+- Zeskanowane pliki PDF i obrazy są odczytywane za pomocą rozpoznawania tekstu (OCR), po grecku i angielsku.
+- Plik nie jest nigdzie wysyłany.
 
-Pliki PDF i DOCX zawierają skomplikowane formatowanie oraz elementy zbędne, które utrudniają analizę przez modele Sztucznej Inteligencji (ChatGPT, Claude, Gemini itp.).
+## Kroki
 
-* **Optymalne zrozumienie przez AI:** Format Markdown zachowuje jedynie strukturę tekstu (nagłówki, listy, tabele) w postaci czystego tekstu, co pozwala sztucznej inteligencji precyzyjnie analizować dokumenty.
-* **Oszczędność tokenów:** Zajmuje znacznie mniej pamięci kontekstowej, co umożliwia wklejanie większych dokumentów do zapytań.
-* **Brak błędów:** Eliminuje zniekształcenia znaków i błędy formatowania powstające przy zwykłym kopiowaniu z plików PDF.
+1. Przeciągnij plik do okna lub kliknij **„Wybierz plik”**.
+2. Sprawdź tekst i popraw, co trzeba.
+3. Kliknij **„Kopiuj”** lub **„Zapisz jako...”**.
 
-#### **Instrukcja krok po kroku:**
+## Ograniczenia
 
-1. **Wybór języka (Opcjonalnie):** Kliknij ikonę w prawym górnym rogu, aby wybrać język interfejsu.
-2. **Import pliku:**
-   * Przeciągnij i upuść plik w obszarze **„Przeciągnij plik tutaj”** (Drag & Drop), **lub**
-   * Kliknij przycisk **„Wybierz plik (pdf-docx-odt)”**, aby odnaleźć go na komputerze.
-3. **Automatyczna konwersja:** Proces konwersji rozpoczyna się natychmiast.
-4. **Podgląd:** Sprawdź wygenerowany tekst w oknie **„Podgląd Markdown”**.
-5. **Zapis:** Kliknij **„Zapisz jako...”**, aby pobrać gotowy plik `.md` (lub „Zamknij”, aby powrócić do menu).
+Obrazy z dokumentu nie są przenoszone. Tabele PDF bez linii, wzory matematyczne i tekst z OCR wymagają sprawdzenia.
+
+Wymaga systemu Windows 10 lub 11 (64-bitowego) z Microsoft Edge WebView2.
 
 ---
 
-**Prawa autorskie:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licencja (Licencja MIT)**
-
-Niniejszym udziela się bezpłatnie zgody każdej osobie uzyskującej kopię tego oprogramowania na korzystanie z niego bez ograniczeń, pod warunkiem dołączenia powyższej informacji o prawach autorskich.
-
-#### **Wyłączenie odpowiedzialności**
-
-OPROGRAMOWANIE JEST DOSTARCZANE „TAKIE, JAKIE JEST”, BEZ JAKICHKOLWIEK GWARANCJI. AUTORZY NIE PONOSZĄ ODPOWIEDZIALNOŚCI ZA JAKIEKOLWIEK ROSZCZENIA LUB SZKODY WYNIKAJĄCE Z UŻYTKOWANIA OPROGRAMOWANIA.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). Licencja MIT. Biblioteki innych autorów mają własne licencje. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

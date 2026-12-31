@@ -1,34 +1,23 @@
-### Használati útmutató — Doc2MD
+# Doc2MD: Használati útmutató
 
-A **Doc2MD** átalakítja dokumentumait (PDF, DOCX, DOC, ODT) tiszta **Markdown (.md)** formátumba.
+A **Doc2MD** egy Windows-program, amely dokumentumokat alakít át **Markdown (.md)** szöveggé, MI-alkalmazásokhoz.
 
-#### **Miért érdemes Markdown (.md) formátumba konvertálni?**
+- Fájlok: PDF, szkennelt PDF, DOCX, ODT, JPG, PNG. Internet nélkül is működik.
+- A szkennelt PDF-eket és képeket szövegfelismeréssel (OCR) olvassa be, görög és angol nyelven.
+- A fájlt sehová sem töltjük fel.
 
-A PDF és DOCX fájlok összetett formázást tartalmaznak, ami megnehezíti a Mesterséges Intelligencia modellek (ChatGPT, Claude, Gemini stb.) számára a feldolgozást.
+## Lépések
 
-* **Optimális AI-értelmezés:** A Markdown kizárólag a szöveg struktúráját (fejlécek, listák, táblázatok) őrzi meg egyszerű szövegként, így az AI pontosan tudja elemezni dokumentumait.
-* **Token-megtakarítás:** Jelentősen kevesebb kontextus-memóriát fogyaszt, így hosszabb dokumentumokat is beilleszthet a beszélgetésekbe.
-* **Hibamentes:** Megszünteti a PDF-ből történő másoláskor fellépő karakterhibákat és formázási torzulásokat.
+1. Húzza a fájlt az ablakba, vagy kattintson a következőre: **„Fájl kiválasztása”**.
+2. Ellenőrizze a szöveget, és javítsa, amit szükséges.
+3. Kattintson a következők egyikére: **„Másolás”** vagy **„Mentés másként...”**.
 
-#### **Használati lépések:**
+## Korlátok
 
-1. **Nyelvválasztás (Opcionális):** Kattintson a jobb felső sarokban található ikonra a kívánt nyelv kiválasztásához.
-2. **Fájl importálása:**
-   * Húzza a fájlt a **„Húzza ide a fájlt”** területre (Drag & Drop), **vagy**
-   * Kattintson a **„Fájl kiválasztása (pdf-docx-odt)”** gombra.
-3. **Automatikus konverzió:** A folyamat azonnal elindul.
-4. **Előnézet:** Tekintse meg az eredményt a **„Markdown előnézet”** ablakban.
-5. **Mentés:** Kattintson a **„Mentés másként...”** gombra a kész `.md` fájl letöltéséhez (vagy „Bezárás” a visszalépéshez).
+A dokumentum képei nem kerülnek át. A vonal nélküli PDF-táblázatokat, a matematikai képleteket és az OCR-szöveget ellenőrizni kell.
+
+Windows 10 vagy 11 (64 bites) és Microsoft Edge WebView2 szükséges.
 
 ---
 
-**Szerzői jogok:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licenc (MIT Licenc)**
-
-Mindenki számára ingyenesen engedélyezett a szoftver használata, másolása, módosítása és terjesztése, feltéve, hogy a fenti szerzői jogi nyilatkozat minden másolatban szerepel.
-
-#### **Felelősség kizárása**
-
-A SZOFTVERT „AHOGY VAN” FORMÁBAN BIZTOSÍTJUK, BÁRMILYEN KIFEJEZETT VAGY HALLGATÓLAGOS GARANCIA NÉLKÜL. A SZERZŐK NEM VÁLLALNAK FELELŐSSÉGET SEMMILYEN KÁRÉRT.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT-licenc. A külső könyvtáraknak saját licencük van. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

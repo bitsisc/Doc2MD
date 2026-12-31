@@ -1,34 +1,23 @@
-### Naudotojo vadovas — Doc2MD
+# Doc2MD: Naudojimo instrukcija
 
-**Doc2MD** paverčia jūsų dokumentus (PDF, DOCX, DOC, ODT) į švarią **Markdown (.md)** formatą.
+**Doc2MD** yra „Windows“ programa, paverčianti dokumentus **Markdown (.md)** tekstu, tinkamu dirbtinio intelekto programoms.
 
-#### **Kodėl verta konvertuoti failus į Markdown (.md)?**
+- Failai: PDF, nuskenuoti PDF, DOCX, ODT, JPG, PNG. Veikia be interneto.
+- Nuskenuoti PDF ir vaizdai skaitomi atpažįstant tekstą (OCR) graikų ir anglų kalbomis.
+- Jūsų failas niekur neįkeliamas.
 
-PDF ir DOCX failai turi sudėtingą formatavimą, kuris apsunkina Dirbtinio Intelekto modelių (ChatGPT, Claude, Gemini ir kt.) apdorojimą.
+## Žingsniai
 
-* **Optimalus DI supratimas:** Markdown išsaugo tik teksto struktūrą (antraštės, sąrašai, lentelės) grynuoju tekstu, todėl DI gali tiksliai analizuoti jūsų dokumentus.
-* **Leksinių vienetų (Tokenų) taupymas:** Naudoja gerokai mažiau konteksto atminties, todėl galite įkelti didesnius dokumentus.
-* **Be klaidų:** Pašalina sugadintus simbolius ir formatavimo klaidas, kylančias kopijuojant iš PDF.
+1. Nuvilkite failą į langą arba spustelėkite **„Pasirinkti failą“**.
+2. Patikrinkite tekstą ir pataisykite, ką reikia.
+3. Spustelėkite **„Kopijuoti“** arba **„Išsaugoti kaip...“**.
 
-#### **Naudojimo instrukcija:**
+## Apribojimai
 
-1. **Kalbos pasirinkimas (Papildomai):** Spustelėkite piktogramą viršuje dešinėje ir pasirinkite kalbą.
-2. **Failo įkėlimas:**
-   * Nutempkite failą į srityje **„Vilkite failą čia“** (Drag & Drop), **arba**
-   * Spustelėkite mygtuką **„Pasirinkti failą (pdf-docx-odt)“**.
-3. **Automatinis konvertavimas:** Procesas prasideda iškart.
-4. **Peržiūra:** Patikrinkite rezultatą lange **„Markdown peržiūra“**.
-5. **Išsaugojimas:** Spustelėkite **„Išsaugoti kaip...“** ir atsisiųskite `.md` failą (arba „Uždaryti“).
+Dokumento paveikslėliai neperkeliami. PDF lenteles be linijų, matematines formules ir OCR tekstą reikia patikrinti.
+
+Reikia „Windows 10“ arba „11“ (64 bitų) su „Microsoft Edge WebView2“.
 
 ---
 
-**Autorių teisės:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licencija (MIT Licencija)**
-
-Šiuo suteikiamas nemokamas leidimas bet kuriam asmeniui naudotis šia programine įranga be apribojimų.
-
-#### **Atsakomybės ribojimas**
-
-PROGRAMINĖ ĮRANGA TEIKIAMA „TOKIA, KOKIA YRA“, BE JOKIŲ GARANTIJŲ. AUTORIAI NEATSAKO UŽ JOKIUS REIKALAVIMUS AR ŽALĄ.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT licencija. Trečiųjų šalių bibliotekos turi savo licencijas. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

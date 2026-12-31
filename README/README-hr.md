@@ -1,34 +1,23 @@
-### Korisnički priručnik — Doc2MD
+# Doc2MD: Upute za uporabu
 
-**Doc2MD** pretvara vaše dokumente (PDF, DOCX, DOC, ODT) u čisti **Markdown (.md)** format.
+**Doc2MD** je program za Windows koji pretvara dokumente u tekst **Markdown (.md)**, prikladan za aplikacije umjetne inteligencije.
 
-#### **Zašto pretvoriti datoteke u Markdown (.md)?**
+- Datoteke: PDF, skenirani PDF, DOCX, ODT, JPG, PNG. Radi bez interneta.
+- Skenirani PDF-ovi i slike čitaju se prepoznavanjem teksta (OCR), na grčkom i engleskom.
+- Vaša se datoteka nigdje ne prenosi.
 
-PDF i DOCX datoteke sadrže složeno oblikovanje koje otežava obradu modelima Umjetne Inteligencije (ChatGPT, Claude, Gemini itd.).
+## Koraci
 
-* **Optimalno razumijevanje AI-ja:** Markdown zadržava samo strukturu teksta (naslove, popise, tablice) u čistom tekstu, omogućujući AI-ju preciznu analizu dokumenta.
-* **Ušteda tokena:** Troši znatno manje memorije konteksta, što vam omogućuje unos većih dokumenata u upite.
-* **Bez pogrešaka:** Uklanja neispravne znakove i greške pri kopiranju iz PDF-a.
+1. Povucite datoteku u prozor ili kliknite **„Odaberite datoteku”**.
+2. Provjerite tekst i ispravite što je potrebno.
+3. Kliknite **„Kopiraj”** ili **„Spremi kao...”**.
 
-#### **Upute za uporabu:**
+## Ograničenja
 
-1. **Odabir jezika (Neobavezno):** Kliknite na ikonu u gornjem desnom kutu za odabir jezika.
-2. **Uvoz datoteke:**
-   * Povucite i ispustite datoteku u područje **„Povucite datoteku ovdje“** (Drag & Drop), **ili**
-   * Kliknite gumb **„Odaberi datoteku (pdf-docx-odt)“** kako biste je pronašli na računalu.
-3. **Automatska pretvorba:** Postupak pretvorbe započinje odmah.
-4. **Pregled:** Provjerite rezultat u prozoru **„Pregled Markdowna“**.
-5. **Spremanje:** Kliknite **„Spremi kao...“** za preuzimanje `.md` datoteke (ili „Zatvori“ za povratak).
+Slike iz dokumenta se ne prenose. PDF tablice bez crta, matematičke formule i tekst iz OCR-a treba provjeriti.
+
+Zahtijeva Windows 10 ili 11 (64-bitni) s Microsoft Edge WebView2.
 
 ---
 
-**Autorska prava:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licenca (MIT Licenca)**
-
-Ovime se besplatno daje dopuštenje svokoj osobi koja dobije kopiju ovog softvera da ga koristi, kopira, mijenja i distribuira bez ograničenja.
-
-#### **Odricanje od odgovornosti**
-
-SOFTVER SE ISPORUČUJE „TAKAV KAKAV JEST“, BEZ IKAKVIH JAMSTAVA. AUTORI NISU ODGOVORNI NI ZA KAKVE ZAHTJEVE ILI ŠTETE.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). Licenca MIT. Biblioteke trećih strana imaju vlastite licence. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

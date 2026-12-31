@@ -1,34 +1,23 @@
-### Brugervejledning — Doc2MD
+# Doc2MD: Brugsvejledning
 
-**Doc2MD** konverterer dine dokumenter (PDF, DOCX, DOC, ODT) til rent **Markdown-format (.md)**.
+**Doc2MD** er et Windows-program, der omdanner dokumenter til **Markdown-tekst (.md)**, som egner sig til AI-programmer.
 
-#### **Hvorfor konvertere dine filer til Markdown (.md)?**
+- Filer: PDF, scannet PDF, DOCX, ODT, JPG, PNG. Det virker uden internet.
+- Scannede PDF-filer og billeder læses med tekstgenkendelse (OCR) på græsk og engelsk.
+- Din fil bliver ikke uploadet nogen steder.
 
-PDF- og DOCX-filer indeholder kompleks formatering og elementer, der besværligør behandling af AI-modeller (ChatGPT, Claude, Gemini osv.).
+## Trin
 
-* **Optimal AI-forståelse:** Markdown bevarer kun den essentielle tekststruktur (overskrifter, lister, tabeller) i ren tekst, så AI kan analysere dine dokumenter præcist.
-* **Token-besparelse:** Det bruger betydeligt mindre hukommelse, så du kan inkludere større dokumenter i dine AI-prompts.
-* **Fejlfri tekst:** Eliminere ødelagte tegn og formateringsfejl fra almindelig kopiering fra PDF-filer.
+1. Træk filen ind i vinduet, eller klik på **»Vælg fil«**.
+2. Kontrollér teksten, og ret det nødvendige.
+3. Klik på **»Kopiér«** eller **»Gem som...«**.
 
-#### **Trinvis vejledning:**
+## Begrænsninger
 
-1. **Vælg sprog (Valgfrit):** Klik på ikonet øverst til højre for at vælge dit foretrukne sprog.
-2. **Importer fil:**
-   * Træk og slip din fil i området **"Træk filen hertil"** (Drag & Drop), **eller**
-   * Klik på knappen **"Vælg fil (pdf-docx-odt)"** for at finde den på din computer.
-3. **Automatisk konvertering:** Konverteringen starter med det samme.
-4. **Forhåndsvisning:** Tjek resultatet i vinduet **"Markdown-forhåndsvisning"**.
-5. **Gem:** Klik på **"Gem som..."** for at downloade `.md`-filen (eller "Luk" for at vende tilbage).
+Billeder i dokumentet overføres ikke. PDF-tabeller uden linjer, matematiske formler og OCR-tekst skal kontrolleres.
+
+Kræver Windows 10 eller 11 (64-bit) med Microsoft Edge WebView2.
 
 ---
 
-**Ophavsret:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Licens (MIT License)**
-
-Tilladelse gives hermed gratis til enhver, der erhverver en kopi af denne software, til at bruge, kopiere, ændre og distribuere den uden begrænsninger.
-
-#### **Ansvarsfraskrivelse**
-
-SOFTWAREN LEVERES "SOM DEN ER", UDEN NOGEN FORM FOR GARANTI. FORFATTERNE ER IKKE ANSVARLIGE FOR NOGEN KRAV ELLER SKADER I FORBINDELSE MED BRUGEN AF SOFTWAREN.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT-licens. Tredjepartsbiblioteker har deres egne licenser. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

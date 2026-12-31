@@ -1,34 +1,23 @@
-### Lietotāja rokasgrāmata — Doc2MD
+# Doc2MD: Lietošanas pamācība
 
-**Doc2MD** konvertē jūsu dokumentus (PDF, DOCX, DOC, ODT) tīrā **Markdown (.md)** formātā.
+**Doc2MD** ir Windows programma, kas pārvērš dokumentus **Markdown (.md)** tekstā, kurš piemērots mākslīgā intelekta lietotnēm.
 
-#### **Kāpēc konvertēt failus uz Markdown (.md)?**
+- Faili: PDF, skenēti PDF, DOCX, ODT, JPG, PNG. Darbojas bez interneta.
+- Skenētus PDF failus un attēlus nolasa ar teksta atpazīšanu (OCR) grieķu un angļu valodā.
+- Jūsu fails netiek nekur augšupielādēts.
 
-PDF un DOCX faili satur sarežģītu formatējumu, kas apgrūtina Mākslīgā Intelekta modeļu (ChatGPT, Claude, Gemini u.c.) apstrādi.
+## Soļi
 
-* **Optimāla MI izpratne:** Markdown saglabā tikai teksta struktūru (virsrakstus, sarakstus, tabulas) tīrā tekstā, ļaujot MI precīzi analizēt jūsu dokumentus.
-* **Žetonu (Token) ietaupījums:** Patērē ievērojami mazāk konteksta atmiņas, ļaujot promptos iekļaut apjomīgākus dokumentus.
-* **Bez kļūdām:** Novērš bojātās rakstzīmes un formatējuma kļūdas, kas rodas, kopējot tekstu no PDF.
+1. Ievelciet failu logā vai noklikšķiniet uz **“Izvēlēties failu”**.
+2. Pārbaudiet tekstu un izlabojiet, kas nepieciešams.
+3. Noklikšķiniet uz **“Kopēt”** vai **“Saglabāt kā...”**.
 
-#### **Lietošanas sol̦i:**
+## Ierobežojumi
 
-1. **Valodas izvēle (Pēc izvēles):** Noklikšķiniet uz ikonas augšējā labajā stūrī, lai izvēlētos saskarnes valodu.
-2. **Faila importēšana:**
-   * Ievelciet failu zonā **"Ievelciet failu šeit"** (Drag & Drop), **vai**
-   * Noklikšķiniet uz pogas **"Izvēlēties failu (pdf-docx-odt)"**.
-3. **Automātiska konvertēšana:** Konvertēšana sākas uzreiz.
-4. **Priekšskatījums:** Pārbaudiet rezultātu logā **"Markdown priekšskatījums"**.
-5. **Saglabāšana:** Noklikšķiniet uz **"Saglabāt kā..."**, lai lejupielādētu `.md` failu (vai "Aizvērt").
+Dokumenta attēli netiek pārnesti. PDF tabulas bez līnijām, matemātiskas formulas un OCR teksts ir jāpārbauda.
+
+Nepieciešama Windows 10 vai 11 (64 bitu) ar Microsoft Edge WebView2.
 
 ---
 
-**Autortiesības:**  
-[Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/)
-
-#### **Lience (MIT Licence)**
-
-Ar šo jebkurai personai tiek bez maksas piešķirta atļauja izmantot, kopēt un izplatīt šo programmatūru bez ierobežojumiem.
-
-#### **Atruna**
-
-PROGRAMMATŪRA TIEK NODROŠINĀTA "TĀDA, KĀDA TĀ IR", BEZ JEBKĀDĀM GARANTIJĀM. AUTORI NAV ATBILDĪGI PAR JEBKĀDIEM ZAUDĒJUMIEM.
+© [Christos Bitsis](https://www.linkedin.com/in/christos-bitsis/). MIT licence. Trešo pušu bibliotēkām ir savas licences. ([LICENSE](../LICENSE), [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES.txt))

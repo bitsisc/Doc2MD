@@ -1,0 +1,4 @@
+* text=auto
+web/vendor/** -text
+*.gz binary
+*.wasm binary
